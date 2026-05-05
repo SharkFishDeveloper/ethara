@@ -1,0 +1,24 @@
+codex "Build a minimal working Team Task Manager MVP in my current Next.js App Router project using JavaScript (not TypeScript), Tailwind CSS, Drizzle ORM, and PostgreSQL (Aiven).
+
+Requirements:
+- Keep it extremely simple and small (MVP only)
+- Focus on backend APIs more than UI
+
+Features:
+- Authentication (signup + login using bcrypt + JWT)
+- Roles: ADMIN and MEMBER
+- Create Project (ADMIN only)
+- Create Task (assign to user)
+- Update Task Status (mark DONE / TODO)
+- Dashboard API (tasks + overdue)
+
+Technical:
+- Use Drizzle ORM with users, projects, tasks tables
+- Use REST API routes in /app/api
+- Use simple JWT auth middleware
+- Minimal validation only
+- Basic Tailwind UI (login + dashboard only)
+
+Also:
+- Make everything runnable immediately
+- Do not add extra features"

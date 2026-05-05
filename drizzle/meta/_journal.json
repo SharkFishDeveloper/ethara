@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1778003211872,
+      "tag": "0000_solid_wallow",
+      "breakpoints": true
+    }
+  ]
+}
